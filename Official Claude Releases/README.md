@@ -10,15 +10,17 @@ The status section below is updated by a daily GitHub Action.
 
 ### 🔄 Last Sync
 
-- **UTC**: `2026-11-30 08:13:07 UTC`
-- **Europe/Oslo**: `2026-11-30 09:13:07 CET`
-- **Workflow Run**: [#340](https://github.com/ZackerGrossbart/claude-code-guide/actions/runs/46379679306)
+- **UTC**: `2026-12-01 16:00:32 UTC`
+- **Europe/Oslo**: `2026-12-01 17:00:32 CET`
+- **Workflow Run**: [#341](https://github.com/ZackerGrossbart/claude-code-guide/actions/runs/46685765086)
 
-### ℹ️ No Changes Detected
+### ✅ Files Updated This Run
 
-All tracked files are up to date.
+- **CHANGELOG.md**: +271 / -0
+**Total changes**: +271 / -0 lines
 
 <!-- sync-status:end -->
+
 
 
 
